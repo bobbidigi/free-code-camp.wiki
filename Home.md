@@ -1,4 +1,4 @@
-function findLongestWord(str) {
+`function findLongestWord(str) {
   var words = str.split(' ');
   var maxLength = 0;
 
@@ -9,7 +9,7 @@ function findLongestWord(str) {
   }
 
   return maxLength;
-}
+}`
 
 
 function findLongestWord(str) {
